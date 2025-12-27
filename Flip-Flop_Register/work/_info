@@ -1,0 +1,93 @@
+m255
+K4
+z2
+!s11e MIXED_VERSIONS
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dC:/Users/utente/OneDrive/Desktop/HOBBY/VHDL/And_Gate
+Eflipflop
+Z0 w1759398519
+Z1 DPx3 std 6 textio 0 22 zE1`LPoLg^DX3Oz^4Fj1K3
+Z2 DPx4 ieee 14 std_logic_1164 0 22 cVAk:aDinOX8^VGI1ekP<3
+!i122 15
+Z3 dC:/Users/utente/OneDrive/Desktop/HOBBY/VHDL/Flip-Flop_Register
+Z4 8C:\Users\utente\OneDrive\Desktop\HOBBY\VHDL\Flip-Flop_Register\flipflop.vhd
+Z5 FC:\Users\utente\OneDrive\Desktop\HOBBY\VHDL\Flip-Flop_Register\flipflop.vhd
+l0
+L5 1
+Ve[LL5Xf^PDGAh`hYZcj4l1
+!s100 Wz4`==Z4Le=lI=PaB;0@V1
+Z6 OV;C;2020.1;71
+32
+Z7 !s110 1759398578
+!i10b 1
+Z8 !s108 1759398577.000000
+Z9 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:\Users\utente\OneDrive\Desktop\HOBBY\VHDL\Flip-Flop_Register\flipflop.vhd|
+Z10 !s107 C:\Users\utente\OneDrive\Desktop\HOBBY\VHDL\Flip-Flop_Register\flipflop.vhd|
+!i113 1
+Z11 o-work work -2002 -explicit
+Z12 tExplicit 1 CvgOpt 0
+Artl
+R1
+R2
+DEx4 work 8 flipflop 0 22 e[LL5Xf^PDGAh`hYZcj4l1
+!i122 15
+l18
+L16 10
+V>bb3MMn]i[lDiY:4H30e_1
+!s100 :1F7[b7bb`>o]H8WS5QCP3
+R6
+32
+R7
+!i10b 1
+R8
+R9
+R10
+!i113 1
+R11
+R12
+Eflipflop_tb
+Z13 w1759398572
+R1
+R2
+!i122 16
+R3
+Z14 8C:/Users/utente/OneDrive/Desktop/HOBBY/VHDL/Flip-Flop_Register/flipflop_tb.vhd
+Z15 FC:/Users/utente/OneDrive/Desktop/HOBBY/VHDL/Flip-Flop_Register/flipflop_tb.vhd
+l0
+L4 1
+VV5DN6EBGS?U184OdV[clX0
+!s100 ^NW4E8dKd?5de1UAm^:md0
+R6
+32
+R7
+!i10b 1
+Z16 !s108 1759398578.000000
+Z17 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:/Users/utente/OneDrive/Desktop/HOBBY/VHDL/Flip-Flop_Register/flipflop_tb.vhd|
+!s107 C:/Users/utente/OneDrive/Desktop/HOBBY/VHDL/Flip-Flop_Register/flipflop_tb.vhd|
+!i113 1
+R11
+R12
+Atest_bench
+R1
+R2
+DEx4 work 11 flipflop_tb 0 22 V5DN6EBGS?U184OdV[clX0
+!i122 16
+l20
+L7 43
+V=I2b:DWeZ67Af;_ClXdd^1
+!s100 S8lO0nK:?lQAK<ZZnVld43
+R6
+32
+R7
+!i10b 1
+R16
+R17
+Z18 !s107 C:/Users/utente/OneDrive/Desktop/HOBBY/VHDL/Flip-Flop_Register/flipflop_tb.vhd|
+!i113 1
+R11
+R12

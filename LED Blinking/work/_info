@@ -1,0 +1,95 @@
+m255
+K4
+z2
+!s11e MIXED_VERSIONS
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dC:/Users/utente/OneDrive/Desktop/HOBBY/VHDL/Flip-Flop_Register
+Eled1
+Z0 w1759674568
+Z1 DPx4 ieee 11 numeric_std 0 22 aU^R8eGcicLcUFIaBQSL>3
+Z2 DPx3 std 6 textio 0 22 zE1`LPoLg^DX3Oz^4Fj1K3
+Z3 DPx4 ieee 14 std_logic_1164 0 22 cVAk:aDinOX8^VGI1ekP<3
+!i122 81
+Z4 dC:/Users/utente/OneDrive/Desktop/HOBBY/VHDL/LED Blinking
+Z5 8C:\Users\utente\OneDrive\Desktop\HOBBY\VHDL\LED Blinking\led1.vhd
+Z6 FC:\Users\utente\OneDrive\Desktop\HOBBY\VHDL\LED Blinking\led1.vhd
+l0
+L5 1
+V5m^El`N?h<kJ1RN@H[DG[1
+!s100 D;b]2VMb7YPI>k5:`^P301
+Z7 OV;C;2020.1;71
+32
+Z8 !s110 1759674675
+!i10b 1
+Z9 !s108 1759674674.000000
+Z10 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:\Users\utente\OneDrive\Desktop\HOBBY\VHDL\LED Blinking\led1.vhd|
+Z11 !s107 C:\Users\utente\OneDrive\Desktop\HOBBY\VHDL\LED Blinking\led1.vhd|
+!i113 1
+Z12 o-work work -2002 -explicit
+Z13 tExplicit 1 CvgOpt 0
+Artl
+R1
+R2
+R3
+DEx4 work 4 led1 0 22 5m^El`N?h<kJ1RN@H[DG[1
+!i122 81
+l25
+L15 35
+VO=cbhbjnlSVaE:a[m1c=z3
+!s100 8eJMNKF]3jEgTWWEf3ad10
+R7
+32
+R8
+!i10b 1
+R9
+R10
+R11
+!i113 1
+R12
+R13
+Eled1_tb
+Z14 w1759674671
+R2
+R3
+!i122 82
+R4
+Z15 8C:\Users\utente\OneDrive\Desktop\HOBBY\VHDL\LED Blinking\led1_tb.vhd
+Z16 FC:\Users\utente\OneDrive\Desktop\HOBBY\VHDL\LED Blinking\led1_tb.vhd
+l0
+L4 1
+V4z1?enzclj3h=3YcA;JUV2
+!s100 b<OmJ9VRI=;c=J>aB:J002
+R7
+32
+R8
+!i10b 1
+Z17 !s108 1759674675.000000
+Z18 !s90 -reportprogress|300|-work|work|-2002|-explicit|-stats=none|C:\Users\utente\OneDrive\Desktop\HOBBY\VHDL\LED Blinking\led1_tb.vhd|
+Z19 !s107 C:\Users\utente\OneDrive\Desktop\HOBBY\VHDL\LED Blinking\led1_tb.vhd|
+!i113 1
+R12
+R13
+Atest_bench
+R2
+R3
+Z20 DEx4 work 7 led1_tb 0 22 4z1?enzclj3h=3YcA;JUV2
+!i122 82
+l22
+Z21 L7 53
+VDLDDmA^467Z3jeHAN00GX3
+!s100 WS:XG=5gI1WYJz6cj`L;M3
+R7
+32
+R8
+!i10b 1
+R17
+R18
+R19
+!i113 1
+R12
+R13

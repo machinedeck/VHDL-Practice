@@ -1,0 +1,78 @@
+# Compile of led1.vhd failed with 3 errors.
+# Compile of led1_tb.vhd was successful.
+# 2 compiles, 1 failed with 3 errors.
+# Compile of led1.vhd was successful.
+# Compile of led1_tb.vhd was successful.
+# 2 compiles, 0 failed with no errors.
+vsim -gui work.led1
+# vsim -gui work.led1 
+# Start time: 16:24:21 on Oct 05,2025
+# Loading std.standard
+# Loading std.textio(body)
+# Loading ieee.std_logic_1164(body)
+# Loading ieee.numeric_std(body)
+# Loading work.led1(rtl)
+add wave -position insertpoint sim:/led1/*
+run
+# Compile of led1.vhd was successful.
+# Compile of led1_tb.vhd was successful.
+# 2 compiles, 0 failed with no errors.
+restart
+# ** Note: (vsim-12125) Error and warning message counts have been reset to '0' because of 'restart'.
+# Loading work.led1(rtl)
+# Warning in wave window restart: (vish-4014) No objects found matching '/led1/step2'. 
+# Warning in wave window restart: (vish-4014) No objects found matching '/led1/ledin'. 
+run
+# GetModuleFileName: The specified module could not be found.
+# 
+# 
+vsim -gui work.led1_tb
+# End time: 16:27:51 on Oct 05,2025, Elapsed time: 0:03:30
+# Errors: 0, Warnings: 1
+# vsim -gui work.led1_tb 
+# Start time: 16:27:51 on Oct 05,2025
+# Loading std.standard
+# Loading std.textio(body)
+# Loading ieee.std_logic_1164(body)
+# Loading work.led1_tb(test_bench)
+# Loading ieee.numeric_std(body)
+# Loading work.led1(rtl)
+vsim -gui work.led1_tb
+# End time: 16:28:10 on Oct 05,2025, Elapsed time: 0:00:19
+# Errors: 0, Warnings: 1
+# vsim -gui work.led1_tb 
+# Start time: 16:28:10 on Oct 05,2025
+# Loading std.standard
+# Loading std.textio(body)
+# Loading ieee.std_logic_1164(body)
+# Loading work.led1_tb(test_bench)
+# Loading ieee.numeric_std(body)
+# Loading work.led1(rtl)
+add wave -position insertpoint sim:/led1_tb/*
+run
+# Compile of led1.vhd was successful.
+# Compile of led1_tb.vhd was successful.
+# 2 compiles, 0 failed with no errors.
+restart
+# ** Note: (vsim-12125) Error and warning message counts have been reset to '0' because of 'restart'.
+# Loading work.led1_tb(test_bench)
+# Loading work.led1(rtl)
+run
+# GetModuleFileName: The specified module could not be found.
+# 
+# 
+run
+# Compile of led1.vhd was successful.
+# Compile of led1_tb.vhd was successful.
+# 2 compiles, 0 failed with no errors.
+restart
+# ** Note: (vsim-12125) Error and warning message counts have been reset to '0' because of 'restart'.
+# Loading work.led1_tb(test_bench)
+# Loading work.led1(rtl)
+run
+# GetModuleFileName: The specified module could not be found.
+# 
+# 
+run
+# End time: 20:15:02 on Oct 06,2025, Elapsed time: 27:46:52
+# Errors: 0, Warnings: 1
